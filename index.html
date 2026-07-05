@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>ArtMarket - Vente d'œuvres</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎨 ArtMarket</h1>
+  <nav>
+    <button onclick="showPage('dashboard')">Tableau de bord</button>
+    <button onclick="showPage('shop')">Marché</button>
+    <button onclick="showPage('chat')">Chat</button>
+  </nav>
+</header>
+
+<!-- TABLEAU DE BORD -->
+<section id="dashboard" class="page active">
+  <h2>📊 Tableau de bord</h2>
+  <p>
+    Bienvenue sur ArtMarket. Cette plateforme permet aux artistes de publier leurs œuvres
+    et aux clients de les acheter facilement et en toute sécurité.
+  </p>
+</section>
+
+<!-- BOUTIQUE -->
+<section id="shop" class="page">
+  <h2>🖼️ Marché des œuvres</h2>
+
+  <div class="product">
+    <h3>Peinture moderne</h3>
+    <p>Prix : 50$</p>
+    <button onclick="buy('Peinture moderne', 50)">Acheter</button>
+  </div>
+
+  <div class="product">
+    <h3>Sculpture artisanale</h3>
+    <p>Prix : 120$</p>
+    <button onclick="buy('Sculpture artisanale', 120)">Acheter</button>
+  </div>
+
+</section>
+
+<!-- ACHAT -->
+<section id="buyPage" class="page">
+  <h2>💳 Achat</h2>
+
+  <div id="buyInfo"></div>
+
+  <input type="text" id="name" placeholder="Nom du client">
+  <input type="text" id="card" placeholder="Numéro de transfert (simulation)">
+
+  <button onclick="confirmPayment()">Valider paiement</button>
+
+  <p id="paymentStatus"></p>
+</section>
+
+<!-- CHAT -->
+<section id="chat" class="page">
+  <h2>💬 Chat client - vendeur</h2>
+
+  <div id="chatBox"></div>
+
+  <input type="text" id="message" placeholder="Écrire un message">
+  <button onclick="sendMessage()">Envoyer</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
